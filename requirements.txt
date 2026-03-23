@@ -1,0 +1,9 @@
+google-genai
+playwright
+python-dotenv
+sqlalchemy
+pandas
+streamlit
+plotly
+rich
+schedule
